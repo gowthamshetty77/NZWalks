@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NZWalks.API", "NZWalks.API\NZWalks.API.csproj", "{0DACB781-204C-43A4-BAC0-8E1B922210DE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NZWalks.UI", "NZWalks.UI\NZWalks.UI.csproj", "{7DD6A59B-18D7-4B63-9478-509BC97C98A8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0DACB781-204C-43A4-BAC0-8E1B922210DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0DACB781-204C-43A4-BAC0-8E1B922210DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0DACB781-204C-43A4-BAC0-8E1B922210DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0DACB781-204C-43A4-BAC0-8E1B922210DE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7DD6A59B-18D7-4B63-9478-509BC97C98A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DD6A59B-18D7-4B63-9478-509BC97C98A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DD6A59B-18D7-4B63-9478-509BC97C98A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DD6A59B-18D7-4B63-9478-509BC97C98A8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FC00FE02-7828-4630-B115-57786F629A74}
+	EndGlobalSection
+EndGlobal
